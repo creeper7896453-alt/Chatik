@@ -14,7 +14,7 @@ android {
         minSdk = 26
         targetSdk = 34
         versionCode = 1
-        versionName = "1.0"
+        versionName = "1.1"
 
         // адрес сервера берётся из gradle.properties (BASE_URL), кавычки тут трогать не нужно
         val baseUrl = (project.findProperty("BASE_URL") as String?) ?: "http://10.0.2.2:3000/"
